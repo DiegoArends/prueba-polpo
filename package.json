@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "db:setup": "npx prisma db push && npx prisma db seed"
+    "postinstall": "prisma generate",
+    "db:setup": "npx prisma generate && npx prisma db push && npx prisma db seed"
   },
   "prisma": {
     "seed": "tsx prisma/seed.ts"
